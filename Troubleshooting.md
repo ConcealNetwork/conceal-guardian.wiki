@@ -128,6 +128,6 @@ This guide helps you solve common issues with Conceal Node Guardian.
    - Ask in the #smart-nodes channel
    - Share logs and error messages
 
-3. **Documentation**
-   - Review [Installation Guide](Installation.md)
-   - Check [Usage Guide](Usage.md) 
+3. **Check Documentation**
+   - Review [Installation Guide](Installation)
+   - Check [Usage Guide](Usage) 

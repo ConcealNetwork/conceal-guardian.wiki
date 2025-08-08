@@ -318,5 +318,5 @@ The guardian validates configuration on startup:
 
 After configuring your guardian:
 
-- **[Usage](Usage.md)** - How to use and manage the guardian
-- **[Troubleshooting](Troubleshooting.md)** - Solve configuration issues
+- **[Usage](Usage)** - How to use and manage the guardian
+- **[Troubleshooting](Troubleshooting)** - Solve configuration issues

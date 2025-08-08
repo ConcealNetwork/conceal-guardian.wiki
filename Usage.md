@@ -175,4 +175,4 @@ If you encounter issues:
 1. Check logs for error messages
 2. Verify daemon is running
 3. Check network connectivity
-4. See [Troubleshooting Guide](Troubleshooting.md) 
+4. See [Troubleshooting Guide](Troubleshooting) 

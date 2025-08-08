@@ -16,15 +16,15 @@ Conceal Node Guardian is a robust monitoring and management system for Conceal N
 
 ## Quick Start
 
-1. **[Installation Guide](Installation.md)** - Get started with installation
-2. **[Configuration](Configuration.md)** - Learn how to configure the guardian
-3. **[Usage Guide](Usage.md)** - Understand how to run and manage the guardian
-4. **[Troubleshooting](Troubleshooting.md)** - Solve common issues
+1. **[Installation Guide](Installation)** - Get started with installation
+2. **[Configuration](Configuration)** - Learn how to configure the guardian
+3. **[Usage Guide](Usage)** - Understand how to run and manage the guardian
+4. **[Troubleshooting](Troubleshooting)** - Solve common issues
 
 ## Advanced Guides
 
-- **[HTTPS Setup](HOW-TO_HTTPS.md)** - Set up HTTPS access for your node
-- **[SSL Certificate Setup](HOW-TO_self-issue-SSL-certificate.md)** - Self-issue SSL certificates
+- **[HTTPS Setup](HOW-TO_HTTPS)** - Set up HTTPS access for your node
+- **[SSL Certificate Setup](HOW-TO_self-issue-SSL-certificate)** - Self-issue SSL certificates
 
 ## Key Features
 
@@ -91,7 +91,7 @@ Conceal Node Guardian is a robust monitoring and management system for Conceal N
 
 ## Contributing
 
-We welcome contributions! Please see our [Contributing Guide](Contributing.md) for details on how to submit pull requests, report issues, and contribute to the project.
+We welcome contributions! Please see our [Contributing Guide](Contributing) for details on how to submit pull requests, report issues, and contribute to the project.
 
 ---
 

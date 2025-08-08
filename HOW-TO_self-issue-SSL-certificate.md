@@ -20,7 +20,7 @@ d. [Certificate Autorenewal](#d-certificate-autorenewal)
 
 ## 1. Preamble
 
-This tutorial aims to provide guidance to self-issue SSL certifificate for your node being accessible via https. The general method to reverse proxy your node over https is provided in the [HOW-TO_HTTPS.md](./HOW-TO_HTTPS.md) tutorial.  
+This tutorial aims to provide guidance to self-issue SSL certifificate for your node being accessible via https. The general method to reverse proxy your node over https is provided in the [HOW-TO_HTTPS](./HOW-TO_HTTPS) tutorial.  
 
 Self-issuing certificate has some benefits:  
 * save some money (in case the domain name provider charge for this service)
@@ -37,7 +37,7 @@ You should be familiar with terminal command usage, navigation to folders and wo
 ### b. Domain Name  
 Let’s say you acquired *your_domain.xyz*  
 
-You have acquired a domain name and opt to issue the SSL certificate on your own. So you would be at step 4.a. of [HOW-TO_HTTPS.md](./HOW-TO_HTTPS.md) tutorial.
+You have acquired a domain name and opt to issue the SSL certificate on your own. So you would be at step 4.a. of [HOW-TO_HTTPS](./HOW-TO_HTTPS) tutorial.
 Also you will need your Apache config file fully ready, therefore all 4.b. steps completed except testing and SSLCertificate lines commented with # :
 ```
 # Certbot (automatique certification) or Letsencrypt from DomainName provider
@@ -165,7 +165,7 @@ you should obtain again :
   
 ---
   
-from here you can refork to step 5 of [HOW-TO_HTTPS.md](./HOW-TO_HTTPS.md) tutorial.  
+from here you can refork to step 5 of [HOW-TO_HTTPS](./HOW-TO_HTTPS) tutorial.  
 
 ## 4. Notes
  We decided to proceed with a conservative approach, you can also elect to have Cerbot intervene in your config file using `sudo certbot --apache` instead of `sudo certbot certonly --apache` command when doing the setup.

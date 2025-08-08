@@ -213,5 +213,7 @@ The setup process will ask you several questions:
 
 ## Next Steps
 
-- **[Usage Guide](Usage.md)** - Learn how to manage and monitor your guardian
-- **[Troubleshooting](Troubleshooting.md)** - Solve common issues 
+After installation:
+
+- **[Usage Guide](Usage)** - Learn how to manage and monitor your guardian
+- **[Troubleshooting](Troubleshooting)** - Solve common issues 

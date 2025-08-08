@@ -6,17 +6,17 @@ Welcome to the comprehensive documentation for Conceal Node Guardian. This wiki 
 
 ### 📚 **Main Guides**
 
-- **[Home](Home.md)** - Overview and quick start guide
-- **[Installation](Installation.md)** - Complete installation guide
-- **[Usage](Usage.md)** - How to use and manage the guardian
-- **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
+- **[Home](Home)** - Overview and quick start guide
+- **[Installation](Installation)** - Complete installation guide
+- **[Usage](Usage)** - How to use and manage the guardian
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ### 🚀 **Quick Start**
 
-1. **Installation**: Follow the [Installation Guide](Installation.md) for your platform
-2. **Configuration**: Use the [Configuration Guide](Configuration.md) to set up your node
-3. **Usage**: Learn how to manage your guardian with the [Usage Guide](Usage.md)
-4. **Troubleshooting**: Check the [Troubleshooting Guide](Troubleshooting.md) if you encounter issues
+1. **Installation**: Follow the [Installation Guide](Installation) for your platform
+2. **Configuration**: Use the [Configuration Guide](Configuration) to set up your node
+3. **Usage**: Learn how to manage your guardian with the [Usage Guide](Usage)
+4. **Troubleshooting**: Check the [Troubleshooting Guide](Troubleshooting) if you encounter issues
 
 ### 📋 **Platform Support**
 
@@ -45,13 +45,13 @@ Welcome to the comprehensive documentation for Conceal Node Guardian. This wiki 
 ### 📖 **Documentation Sections**
 
 #### **Getting Started**
-- [Home](Home.md) - Overview and architecture
-- [Installation](Installation.md) - Step-by-step installation
-- [Configuration](Configuration.md) - Setup and configuration
+- [Home](Home) - Overview and architecture
+- [Installation](Installation) - Step-by-step installation
+- [Configuration](Configuration) - Setup and configuration
 
 #### **Usage & Management**
-- [Usage](Usage.md) - Daily operations and monitoring
-- [Troubleshooting](Troubleshooting.md) - Problem solving
+- [Usage](Usage) - Daily operations and monitoring
+- [Troubleshooting](Troubleshooting) - Problem solving
 
 ### 🔍 **Finding Information**
 
@@ -59,14 +59,14 @@ Welcome to the comprehensive documentation for Conceal Node Guardian. This wiki 
 Configuration
 
 **By Platform:**
-- **Windows**: [Installation](Installation.md) → Windows section
-- **Linux**: [Installation](Installation.md) → Ubuntu sections
-- **macOS**: [Installation](Installation.md) → macOS section
+- **Windows**: [Installation](Installation) → Windows section
+- **Linux**: [Installation](Installation) → Ubuntu sections
+- **macOS**: [Installation](Installation) → macOS section
 
 ### 📞 **Getting Help**
 
 1. **Check Documentation**: Search this wiki for your issue
-2. **Troubleshooting**: Review the [Troubleshooting Guide](Troubleshooting.md)
+2. **Troubleshooting**: Review the [Troubleshooting Guide](Troubleshooting)
 3. **Community Support**: Join the [Conceal Network Discord](https://discord.gg/conceal)
 4. **GitHub Issues**: Report bugs on [GitHub](https://github.com/ConcealNetwork/conceal-guardian/issues)
 
