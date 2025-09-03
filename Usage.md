@@ -53,9 +53,8 @@ sudo systemctl start ccx-guardian
 #### Binary Method
 ```bash
 # Linux
-sudo ./guardian-linux64 --service install
-sudo systemctl start ccx-guardian
-sudo systemctl enable ccx-guardian
+./guardian-linux64 --service install
+./guardian-linux64 --service start
 
 # Windows
 guardian-win64.exe --service install
@@ -68,10 +67,11 @@ guardian-win64.exe --service start
 # Linux
 sudo systemctl start ccx-guardian
 sudo systemctl stop ccx-guardian
-sudo systemctl status ccx-guardian
+systemctl status ccx-guardian
 # or using binary
-sudo ./guardian-linux64 --service start
-sudo ./guardian-linux64 --service stop
+./guardian-linux64 --service start
+./guardian-linux64 --service stop
+./guardian-linux64 --service status
 
 # Windows
 guardian-win64.exe --service start
@@ -152,6 +152,9 @@ node index.js --node update
 
 # Update daemon
 ./guardian-linux64 --node update
+
+# Update Guardian
+./guardian-linux64 --update
 ```
 
 ## Monitoring

@@ -68,7 +68,7 @@ This guide helps you solve common issues with Conceal Node Guardian.
 **Solutions:**
 1. **Check Firewall Rules**
    ```bash
-   # Check if ports 16000 and 8080 are open
+   # Check if ports 16000 and optionaly 8080 are open
    sudo ufw status
    sudo iptables -L
    
