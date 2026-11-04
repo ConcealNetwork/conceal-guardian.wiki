@@ -34,6 +34,8 @@ This guide helps you solve common issues with Conceal Node Guardian.
 1. **Check Daemon Path**
    ```bash
    # Test daemon manually
+   /path/to/conceal-daemon --version
+   # or legacy
    /path/to/conceald --version
    ```
 
@@ -68,7 +70,7 @@ This guide helps you solve common issues with Conceal Node Guardian.
 **Solutions:**
 1. **Check Firewall Rules**
    ```bash
-   # Check if ports 16000 and optionaly 8080 are open
+   # Check if ports 16000 and 8080 are open
    sudo ufw status
    sudo iptables -L
    
@@ -114,6 +116,16 @@ This guide helps you solve common issues with Conceal Node Guardian.
    }
    ```
 
+
+## Daemon Log Location
+
+Guardian looks for the daemon log in the Conceal Core data directory first, then beside the binary:
+
+- Linux: `~/.conceal/` (e.g. `~/.conceal/conceal-daemon.log` or `~/.conceal/conceald.log`)
+- Windows: `%APPDATA%\conceal\`
+- macOS: `~/Library/Application Support/conceal/`
+
+If neither location has a log file yet, the API log endpoint may be empty until the daemon has written one.
 
 ## Getting Help
 

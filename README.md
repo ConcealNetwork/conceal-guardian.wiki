@@ -21,20 +21,27 @@ Welcome to the comprehensive documentation for Conceal Node Guardian. This wiki 
 ### 📋 **Platform Support**
 
 - **Windows**: Complete support with precompiled binaries
-- **Ubuntu 22.04**: Full support with systemd service
-- **Ubuntu 24.04**: Full support with systemd service
-- **macOS**: Support for development and testing
+- **Ubuntu 22.04**: Full support with systemd service (SEA binary)
+- **Ubuntu 24.04**: Full support with systemd service (SEA binary)
+- **Ubuntu 26.04**: Full support with systemd service (SEA binary)
+- **macOS**: Support for development and testing (from source)
 
 ### 🔧 **Key Features**
 
-- **Automatic Daemon Management**: Monitors and restarts the Conceal daemon
+- **Automatic Daemon Management**: Monitors and restarts `conceal-daemon` (legacy `conceald` still accepted)
+- **Packaged daemon support**: Empty `node.path` can start `/usr/bin` / `PATH` `conceal-daemon`
 - **Pool Integration**: Connects to the Conceal network pool
 - **Notification System**: Discord and email alerts
 - **Web API**: Real-time node status and monitoring
 - **Security Features**: TOCTOU protection, input sanitization, CodeQL compliance
 
-### 🛡️ **Security Highlights**
+### 🛡️ **Release Highlights**
 
+- **v0.7.10**:
+  - Dual-name daemon support (`conceal-daemon` preferred; `conceald` fallback)
+  - Daemon log lookup from Core data directory first
+  - Node.js **22.23.4+** required for source installs
+  - SEA prebuilds for Ubuntu 22 / 24 / 26
 - **v0.7.5 Security Improvements**:
   - CodeQL compliance (fixed unsafe-jquery-plugin and file-operation-race)
   - Atomic file operations with retry mechanisms
@@ -71,4 +78,4 @@ Configuration
 4. **GitHub Issues**: Report bugs on [GitHub](https://github.com/ConcealNetwork/conceal-guardian/issues)
 
 
-*For the latest updates, check the [GitHub repository](https://github.com/ConcealNetwork/conceal-guardian) and [releases page](https://github.com/ConcealNetwork/conceal-guardian/releases).* 
+*For the latest updates, check the [GitHub repository](https://github.com/ConcealNetwork/conceal-guardian) and [releases page](https://github.com/ConcealNetwork/conceal-guardian/releases).*

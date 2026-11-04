@@ -6,13 +6,13 @@ Welcome to the Conceal Node Guardian Wiki! This comprehensive guide will help yo
 
 Conceal Node Guardian is a robust monitoring and management system for Conceal Network nodes. It provides:
 
-- **Automatic Daemon Management**: Monitors and restarts the `conceald` daemon when needed
+- **Automatic Daemon Management**: Monitors and restarts the `conceal-daemon` daemon when needed (legacy name `conceald` is still accepted)
 - **Error Detection & Recovery**: Catches daemon errors and automatically restarts the process
 - **Pool Integration**: Connects to the Conceal network pool for infrastructure monitoring
 - **Notification System**: Sends alerts via Discord webhooks and email
 - **Web API**: Provides real-time node status information
 - **Security Features**: Implements secure file operations and input sanitization
-- **Cross-Platform Support**: Works on Windows, Linux (Ubuntu 22/24), and macOS
+- **Cross-Platform Support**: Works on Windows, Linux (Ubuntu 22/24/26), and macOS
 
 ## Quick Start
 
@@ -64,7 +64,7 @@ Conceal Node Guardian is a robust monitoring and management system for Conceal N
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
 │   Guardian      │    │   Conceal       │    │   Pool Service  │
 │   Process       │◄──►│   Daemon        │    │   (Optional)    │
-│                 │    │   (conceald)    │    │                 │
+│                 │    │ (conceal-daemon)│    │                 │
 └─────────────────┘    └─────────────────┘    └─────────────────┘
          │                       │                       │
          ▼                       ▼                       ▼
@@ -75,6 +75,13 @@ Conceal Node Guardian is a robust monitoring and management system for Conceal N
 ```
 
 ## Recent Updates
+
+### v0.7.10
+- **Daemon naming**: Prefers `conceal-daemon` / `conceal-daemon.exe` (Conceal Core >= 6.7.6); keeps legacy `conceald` / `conceald.exe` when the new name is absent
+- **Packaged binary lookup**: With an empty `node.path`, also starts a packaged `conceal-daemon` from `/usr/bin` or `PATH`
+- **Daemon logs**: Reads the daemon log from the Core data directory (`~/.conceal`, `%APPDATA%\conceal`, or `~/Library/Application Support/conceal`) first, then falls back beside the binary
+- **Node.js (source installs)**: Requires Node.js **22.23.4** or higher (`engines` + startup check)
+- **Prebuilt SEA binaries**: Self-contained (embedded Node.js runtime); host needs matching glibc — builds for Ubuntu 22.04, 24.04, and 26.04
 
 ### v0.7.5 Security Improvements
 - **CodeQL Compliance**: Fixed unsafe-jquery-plugin and file operation race conditions
@@ -95,4 +102,4 @@ We welcome contributions! Please see our [Contributing Guide](Contributing) for 
 
 ---
 
-*Last updated: August 2024* 
+*Last updated: November 2026 (Guardian 0.7.10)*

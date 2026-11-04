@@ -53,8 +53,9 @@ sudo systemctl start ccx-guardian
 #### Binary Method
 ```bash
 # Linux
-./guardian-linux64 --service install
-./guardian-linux64 --service start
+sudo ./guardian-linux64 --service install
+sudo systemctl start ccx-guardian
+sudo systemctl enable ccx-guardian
 
 # Windows
 guardian-win64.exe --service install
@@ -67,11 +68,10 @@ guardian-win64.exe --service start
 # Linux
 sudo systemctl start ccx-guardian
 sudo systemctl stop ccx-guardian
-systemctl status ccx-guardian
+sudo systemctl status ccx-guardian
 # or using binary
-./guardian-linux64 --service start
-./guardian-linux64 --service stop
-./guardian-linux64 --service status
+sudo ./guardian-linux64 --service start
+sudo ./guardian-linux64 --service stop
 
 # Windows
 guardian-win64.exe --service start

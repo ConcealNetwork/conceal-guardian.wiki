@@ -7,14 +7,15 @@ This guide covers installing Conceal Node Guardian on all supported platforms.
 - [Prerequisites](#prerequisites)
 - [Platform-Specific Instructions](#platform-specific-instructions)
   - [Windows](#windows)
-  - [Ubuntu](#ubuntu)
+  - [Ubuntu 22.04 / 24.04 / 26.04](#ubuntu-2204--2404--2604)
   - [macOS](#macos)
 - [Post-Installation Setup](#post-installation-setup)
 - [Next Steps](#next-steps)
 
 ## Prerequisites
 
-- **Operating System**: Windows 10+, Ubuntu 22.04+, Ubuntu 24.04+, or macOS 10.15+
+- **Node.js (source installs only)**: Version **22.23.4** or higher — required when running from source (`node index.js`); enforced by `package.json` `engines` and a startup check. The prebuilt `guardian-linux64` SEA binary is self-contained (embeds its own Node.js runtime) and needs no Node.js installation on the host (glibc only: Ubuntu 22.04 / 24.04 / 26.04 as shipped)
+- **Operating System**: Windows 10+, Ubuntu 22.04+, Ubuntu 24.04+, Ubuntu 26.04+, or macOS 10.15+
 - **Memory**: Minimum 2GB RAM (4GB recommended)
 - **Storage**: 10GB free space
 
@@ -24,10 +25,10 @@ This guide covers installing Conceal Node Guardian on all supported platforms.
 
 #### Node.js Method
 ##### Prerequisites
-- **Node.js**: Version 20.0.0 or higher
+- **Node.js**: Version 22.23.4 or higher
 
 1. **Install Node.js**
-   - Download Node.js 20.x from [nodejs.org](https://nodejs.org/)
+   - Download Node.js 22.x LTS from [nodejs.org](https://nodejs.org/) (22.23.4+)
    - Run the installer
    - Verify installation: `node --version`
 
@@ -50,7 +51,7 @@ This guide covers installing Conceal Node Guardian on all supported platforms.
 
 #### Precompiled Binary Method
 1. **Download and Extract**
-   - Download `guardian-win64.zip` from releases
+   - Download `guardian-win64.zip` from [releases](https://github.com/ConcealNetwork/conceal-guardian/releases)
    - **Important**: Right-click the zip file → Properties → Security → Unblock
    - Extract to preferred location
 
@@ -64,13 +65,24 @@ This guide covers installing Conceal Node Guardian on all supported platforms.
    guardian-win64.exe
    ```
 
-### Ubuntu
+### Ubuntu 22.04 / 24.04 / 26.04
+
+Pick the release archive that matches your OS (examples use `22`; substitute `24` or `26`):
+
+- `guardian-linux64-ubuntu-22.tar.gz`
+- `guardian-linux64-ubuntu-24.tar.gz`
+- `guardian-linux64-ubuntu-26.tar.gz`
 
 #### Node.js Method
-1. **Install Node.js**
+1. **Install Node.js 22.23.4+**
    ```bash
-   curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+   # nvm (recommended)
+   nvm install 22.23.4
+
+   # or NodeSource
+   curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
    sudo apt-get install -y nodejs
+   node --version   # must be >= 22.23.4
    ```
 
 2. **Clone and Install**
@@ -91,9 +103,9 @@ This guide covers installing Conceal Node Guardian on all supported platforms.
    ```
 
 #### Precompiled Binary Method
-1. **Download and Extract**
+1. **Download and Extract** (example: Ubuntu 22.04; change `22` → `24` or `26` as needed)
    ```bash
-   wget https://github.com/ConcealNetwork/conceal-guardian/releases/download/v0.7.5/guardian-linux64-ubuntu-22.tar.gz
+   wget https://github.com/ConcealNetwork/conceal-guardian/releases/download/v0.7.10/guardian-linux64-ubuntu-22.tar.gz
    tar -xzf guardian-linux64-ubuntu-22.tar.gz
    cd guardian-linux64-ubuntu-22
    ```
@@ -108,14 +120,17 @@ This guide covers installing Conceal Node Guardian on all supported platforms.
    ./guardian-linux64
    ```
 
+> The SEA binary embeds Node.js — no separate Node.js install is required for the binary method.
+
 ### macOS
 
 #### Node.js Method (Recommended)
 1. **Install Node.js**
    ```bash
-   # Using Homebrew
-   brew install node@20
-   
+   # Using Homebrew / nvm — ensure 22.23.4+
+   brew install node@22
+   # or: nvm install 22.23.4
+
    # Or download from nodejs.org
    ```
 
@@ -143,7 +158,7 @@ This guide covers installing Conceal Node Guardian on all supported platforms.
 
 The setup process will ask you several questions:
 
-- **Daemon Path**: Path to your `conceald` executable (leave empty for auto-download)
+- **Daemon Path**: Path to `conceal-daemon` (legacy name `conceald` is still accepted; leave empty for auto-download / auto-detect)
 - **Node Name**: Public name for your node
 - **Fee-based Node**: Whether to run as a fee-based remote node
 - **Fee Address**: CCX address for fee collection (if applicable)
@@ -151,6 +166,8 @@ The setup process will ask you several questions:
 - **Auto Update**: Enable automatic daemon updates
 - **Pool Registration**: Register with the Conceal network pool
 - **Notifications**: Configure Discord and email notifications
+
+With an empty daemon path, Guardian looks next to itself for `conceal-daemon`, then legacy `conceald`, then for `conceal-daemon` in `/usr/bin` and on `PATH`. A set path is used as given. Packaged binaries under `/usr/bin` are started in place and are not overwritten by Guardian downloads.
 
 ### Configuration File Location
 
@@ -191,7 +208,7 @@ The setup process will ask you several questions:
    ```bash
    # Node.js method
    ps aux | grep "node index.js"
-   
+
    # Binary method
    sudo systemctl status ccx-guardian
    ```
@@ -200,7 +217,7 @@ The setup process will ask you several questions:
    ```bash
    # Node.js method
    tail -f ~/.local/share/ccxNodeGuard/debug.log
-   
+
    # Binary method
    sudo journalctl -u ccx-guardian -f
    ```
@@ -212,7 +229,5 @@ The setup process will ask you several questions:
 
 ## Next Steps
 
-After installation:
-
 - **[Usage Guide](Usage)** - Learn how to manage and monitor your guardian
-- **[Troubleshooting](Troubleshooting)** - Solve common issues 
+- **[Troubleshooting](Troubleshooting)** - Solve common issues
